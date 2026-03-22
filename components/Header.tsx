@@ -36,7 +36,7 @@ export const Header: React.FC<HeaderProps> = ({ location, setLocation, onSearch,
                         value={location}
                         onChange={(e) => setLocation(e.target.value)}
                         onKeyDown={handleKeyDown}
-                        placeholder="Search for a city, e.g., 'Nashville, TN'"
+                        placeholder="Search for a city, e.g., 'Florence, SC'"
                         className="w-full bg-brand-background border border-gray-600 text-brand-text rounded-full py-2 pl-4 pr-12 focus:outline-none focus:ring-2 focus:ring-brand-primary disabled:opacity-50 disabled:cursor-not-allowed"
                         disabled={loading}
                     />

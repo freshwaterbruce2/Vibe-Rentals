@@ -24,7 +24,7 @@ const App: React.FC = () => {
     const [error, setError] = useState<string | null>(null);
     const [isInitialLoad, setIsInitialLoad] = useState<boolean>(true);
     
-    const [location, setLocation] = useState<string>('');
+    const [location, setLocation] = useState<string>('Florence, SC');
     const [searchedLocation, setSearchedLocation] = useState<string>('');
 
     const [selectedPropertyId, setSelectedPropertyId] = useState<string | null>(null);

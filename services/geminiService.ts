@@ -56,7 +56,7 @@ const withRetry = async <T>(apiCall: () => Promise<T>, maxRetries = 4, initialDe
 
 export const generateRentalListings = async (location: string, filters: Filters): Promise<RentalListingsResponse> => {
     const apiCall = async () => {
-        let prompt = `Search the web extensively for rental properties across Tennessee, focusing on listings from private landlords, smaller property management companies, and local Tennessee listing sites. Prioritize sources that are not major, national real estate aggregators. Include standard rentals and "rent to own" properties. Find a diverse and realistic list of up to 100 properties in ${location}.`;
+        let prompt = `Search the web extensively for rental properties within a 25-mile radius of Florence, SC, focusing on listings from private landlords, smaller property management companies, and local South Carolina listing sites. Prioritize sources that are not major, national real estate aggregators. Include standard rentals and "rent to own" properties. Find a diverse and realistic list of up to 100 properties in ${location}.`;
 
         const hasFilters = filters.price.max < 10000 || filters.bedrooms !== 'any' || filters.bathrooms !== 'any' || filters.propertyType !== 'any' || filters.rentToOwn;
 
@@ -84,7 +84,7 @@ interface Property {
   id: string; // A unique identifier
   address: string;
   city: string;
-  state: string; // Should be 'TN'
+  state: string; // Should be 'SC'
   zip: string;
   price: number; // Monthly rental price in USD
   bedrooms: number;
